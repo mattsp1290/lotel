@@ -1,6 +1,6 @@
 # Issue tracking with Beans
 
-Lotel uses the `bn` CLI from [Beans](https://github.com/mattsp1290/beans).
+Lotel uses the `bn` CLI from [Beans](https://github.com/operatorworks/beans).
 Issues live in the shared Git hub at `~/.beans/hub/projects/lotel`.
 They are not files in the lotel repository.
 
